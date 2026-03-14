@@ -1,0 +1,89 @@
+body{
+font-family:Arial;
+margin:0;
+}
+
+.login-body{
+background:linear-gradient(135deg,#2563eb,#06b6d4);
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.login-box{
+background:white;
+padding:40px;
+border-radius:10px;
+width:320px;
+text-align:center;
+}
+
+.login-box input{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+.sidebar{
+position:fixed;
+width:220px;
+height:100%;
+background:#1e293b;
+color:white;
+padding:20px;
+}
+
+.sidebar select,
+.sidebar input{
+width:100%;
+margin:10px 0;
+}
+
+.main{
+margin-left:240px;
+padding:20px;
+}
+
+table{
+border-collapse:collapse;
+width:80%;
+}
+
+th,td{
+border:1px solid #ccc;
+padding:10px;
+text-align:center;
+}
+
+button{
+padding:10px;
+background:#2563eb;
+color:white;
+border:none;
+cursor:pointer;
+margin-top:10px;
+}
+
+.student-body{
+background:#f1f5f9;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.student-box{
+background:white;
+padding:40px;
+border-radius:10px;
+width:320px;
+text-align:center;
+}
+
+.student-box input,
+.student-box select{
+width:100%;
+padding:10px;
+margin:10px 0;
+}

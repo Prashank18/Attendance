@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Admin Dashboard</h1>
+
+<h2>Add Teacher</h2>
+
+<input id="teacherName" placeholder="Teacher Name">
+<input id="teacherUser" placeholder="Username">
+<input id="teacherPass" placeholder="Password">
+
+<button onclick="addTeacher()">Add Teacher</button>
+
+<hr>
+
+<h2>Assign Subject</h2>
+
+<label>Subject</label>
+<input id="subjectName" placeholder="Subject">
+
+<label>Semester</label>
+
+<select id="semesterAssign">
+
+<option value="1">Sem 1</option>
+<option value="2">Sem 2</option>
+<option value="3">Sem 3</option>
+<option value="4">Sem 4</option>
+<option value="5">Sem 5</option>
+<option value="6">Sem 6</option>
+<option value="7">Sem 7</option>
+<option value="8">Sem 8</option>
+
+</select>
+
+<label>Teacher</label>
+<select id="teacherSelect"></select>
+
+<button onclick="assignSubject()">Assign Subject</button>
+
+<h3>Teacher Subjects</h3>
+
+<ul id="teacherList"></ul>
+
+<br>
+
+<a href="index.html">Logout</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>

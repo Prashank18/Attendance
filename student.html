@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Portal</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body class="student-body">
+
+<div class="student-box">
+
+<h1>Check Attendance</h1>
+
+<label>Roll Number</label>
+<input id="roll">
+
+<label>Semester</label>
+
+<select id="sem">
+
+<option value="1">Sem 1</option>
+<option value="2">Sem 2</option>
+<option value="3">Sem 3</option>
+<option value="4">Sem 4</option>
+<option value="5">Sem 5</option>
+<option value="6">Sem 6</option>
+<option value="7">Sem 7</option>
+<option value="8">Sem 8</option>
+
+</select>
+
+<label>Subject</label>
+
+<input id="subject">
+
+<button onclick="checkAttendance()">Check Attendance</button>
+
+<h2 id="percent"></h2>
+
+<canvas id="chart"></canvas>
+
+<br><br>
+
+<a href="index.html">Back</a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
